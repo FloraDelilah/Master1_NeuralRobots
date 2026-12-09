@@ -1,0 +1,21 @@
+While we have had meetings in the past, they were mainly about the following:
+During the meeting on the 19th of October 2026:
+- Getting into the project was a whole and understanding what we were even doing.
+- Understanding what VisibleSim was, and following its tutorials in order to understand how to use it.
+
+When it came to today's meeting:
+We were mainly told about how it would be interesting to expand the number of classes which are being used within a set VisibleSim project.
+After that is done, we will have to look into implementing the Neural Network in itself.
+We will also have to send a report to our professor before our presentation on the 15th, mainly to explain a gist of what we would be explaining but also so that he truly know that we have understood the entire project.
+
+After our presentation on the 15th of December, it would be interesting to send an email to our tutor explaining how it went, and to know if other professors are confident in our ability to move forward.
+Since we already know a good amount when it comes to the concept of Machine Learning, we were told to experiment with the following:
+Comparing Model Accuracy, comparing memory complexity, comparing communication complexity and comparing round counts in order to get the result we want.
+Not only would all of this info be really interesting, it would also be a good way to split the work evenly between all of us so that we can do things faster and more efficently.
+
+----------------------
+When it comes to our Sprint for this week:
+Due to the amount of exams as of late, we haven't had as many as we would've hoped however;
+We have confirmation that every one of us have done the tasks which were asked for, and that we all understoof the main concept of it all.
+Due to having prepared for a presentation that never exactly came, we already have a pretty nifty powerpoint presentation we can edit for December.
+I believe the main work we will have to do will very much be the written report that our tutor asked of us, which is why it is what we will be focusing on, project wise anyway, this week.
